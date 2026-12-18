@@ -17,7 +17,7 @@ gevent==23.9.1
 Pillow==10.1.0
 pip-tools==7.3.0
 psycopg[binary]==3.1.12
-requests==2.31.0
+requests==2.33.0
 requests-futures==1.0.1
 whitenoise[brotli]==6.6.0
 
